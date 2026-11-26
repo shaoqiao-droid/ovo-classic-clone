@@ -2048,10 +2048,6 @@ kbd {
     gap: 4px;
   }
 
-  .hud-right .hud-icon:nth-last-child(2) {
-    display: none;
-  }
-
   .hud-chip.deaths {
     display: none;
   }
@@ -2227,12 +2223,8 @@ kbd {
     display: none;
   }
 
-  .hud-icon:nth-last-child(1) {
+  .hud-icon.fullscreen-btn {
     display: none;
-  }
-
-  .hud-right .hud-icon:nth-last-child(2) {
-    display: grid;
   }
 
   .hud-chip {

@@ -104,6 +104,8 @@ export default function GameScreen({
   const [result, setResult] = useState(null);
   const [runId, setRunId] = useState(0);
   const [fullscreen, setFullscreen] = useState(false);
+  const fullscreenSupported =
+    typeof document !== 'undefined' && !!document.documentElement.requestFullscreen;
 
   const best = progress.best[level.id] ?? null;
 
@@ -249,15 +251,17 @@ export default function GameScreen({
                 <span className="skull">✕</span> {hud.deaths}
               </div>
               {best != null && <div className="hud-chip best-chip">PB {formatTime(best)}</div>}
-              <button className="hud-icon" onClick={onToggleMute} aria-label={muted ? '打开声音' : '静音'}>
+              <button className="hud-icon mute-btn" onClick={onToggleMute} aria-label={muted ? '打开声音' : '静音'}>
                 <IconSound muted={muted} />
               </button>
-              <button className="hud-icon" onClick={pause} aria-label="暂停">
+              <button className="hud-icon pause-btn" onClick={pause} aria-label="暂停">
                 <IconPause />
               </button>
-              <button className="hud-icon" onClick={toggleFullscreen} aria-label={fullscreen ? '退出全屏' : '全屏'}>
-                <IconExpand />
-              </button>
+              {fullscreenSupported && (
+                <button className="hud-icon fullscreen-btn" onClick={toggleFullscreen} aria-label={fullscreen ? '退出全屏' : '全屏'}>
+                  <IconExpand />
+                </button>
+              )}
             </div>
           </div>
 
