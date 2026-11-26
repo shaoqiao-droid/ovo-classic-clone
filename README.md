@@ -87,6 +87,14 @@ src/
 | 05 | THE CLIMB / 向上 | 长竖井攀爬 |
 | 06 | FINAL RUN / 最后一程 | 综合路线 |
 
+![关卡选择](docs/levels.jpg)
+
+## 结算
+
+每局结束会显示本局时间、个人最佳、死亡次数与碎片收集情况。最佳成绩与解锁进度会立即写入本地存储。
+
+![通关结算](docs/clear.jpg)
+
 ## 致谢与声明
 
 灵感与玩法致敬 **Dedra Games** 的 [OvO Classic](https://poki.com/zh/g/ovo-classic)。  
